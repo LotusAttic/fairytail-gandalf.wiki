@@ -1,1 +1,1 @@
-****Bem vindo à GandWiki!
+**Bem vindo à GandWiki!**
